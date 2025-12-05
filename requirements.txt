@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+tensorflow
+librosa
+numpy
+matplotlib
+dvc
+mlflow
+scikit-learn
+pydantic

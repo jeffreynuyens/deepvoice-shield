@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+.DS_Store
+.env
+
+# Comentamos o borramos estas líneas para que SÍ se suban:
+# /data/raw/       
+# /data/processed/ 
+*.h5             
+# *.pkl            
+
+# Mantenemos esto para que ignore la carpeta interna de git
+.git/*.h5

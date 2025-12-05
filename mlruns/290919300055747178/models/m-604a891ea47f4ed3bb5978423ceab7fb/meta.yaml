@@ -1,0 +1,10 @@
+artifact_location: file:///Users/andrenuyens/deepvoice-shield/mlruns/290919300055747178/models/m-604a891ea47f4ed3bb5978423ceab7fb/artifacts
+creation_timestamp: 1764365560650
+experiment_id: '290919300055747178'
+last_updated_timestamp: 1764365566281
+model_id: m-604a891ea47f4ed3bb5978423ceab7fb
+model_type: null
+name: model
+source_run_id: 63cc91a54ca4413fb4009fd8b5e3c1f4
+status: 2
+status_message: null

@@ -1,0 +1,5 @@
+outs:
+- md5: 2c10df21d631fbc0b8bc34644d8aa044
+  size: 611517216
+  hash: md5
+  path: deepvoice_model.h5

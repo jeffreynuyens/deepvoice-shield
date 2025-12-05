@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/andrenuyens/deepvoice-shield/mlruns/290919300055747178/63cc91a54ca4413fb4009fd8b5e3c1f4/artifacts
+end_time: 1764365566285
+entry_point_name: ''
+experiment_id: '290919300055747178'
+lifecycle_stage: active
+run_id: 63cc91a54ca4413fb4009fd8b5e3c1f4
+run_name: vaunted-gnat-27
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764365558993
+status: 3
+tags: []
+user_id: andrenuyens

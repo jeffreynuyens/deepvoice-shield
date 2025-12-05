@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/andrenuyens/deepvoice-shield/mlruns/855563463950751448/c20c16f8830d433098cfab4557ad6ab3/artifacts
+end_time: 1764938261632
+entry_point_name: ''
+experiment_id: '855563463950751448'
+lifecycle_stage: active
+run_id: c20c16f8830d433098cfab4557ad6ab3
+run_name: efficient-bee-227
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764938255096
+status: 3
+tags: []
+user_id: andrenuyens
